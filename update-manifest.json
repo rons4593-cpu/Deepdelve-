@@ -2,7 +2,7 @@
   "package": "com.deepdelve.sigma",
   "version_code": 5,
   "version_name": "0.5.0",
-  "apk_url": "https://github.com/rons4593-cpu/Deepdelve-/releases/download/v0.5.0/deepdelve-3d-android-debug.apk",
+  "apk_url": "https://github.com/rons4593-cpu/Deepdelve-/releases/download/V.0.5.0/deepdelve-3d-android-debug.3.apk",
   "sha256": "77a63dbc6ef249d2b64e6c8901786a76a89f0985bf1bc6919f1eb5e45081a4d8",
   "size_bytes": 27687338,
   "changelog": "Retained six-skill tray, stronger visible skills, cutscene foundation, Ember Exchange store, direct-feedback client, GitHub update manifest wired.",
